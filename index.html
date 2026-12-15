@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090a0d">
+    <meta name="description" content="김기범의 백엔드 개발자 포트폴리오. 더 나은 서비스를 만들기 위해 배우고 성장합니다.">
+    <title>김기범 | Backend Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="page-noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="김기범 포트폴리오 홈">
+        <span class="brand-mark">K</span>
+        <span>GIBEOM KIM<span class="brand-dot">.</span></span>
+      </a>
+      <nav class="main-nav" aria-label="주요 메뉴">
+        <a href="#about">ABOUT</a>
+        <a href="#work">WORK</a>
+        <a href="#stack">STACK</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <a class="header-link" href="mailto:s2559@e-mirim.hs.kr">LET'S TALK <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="story-stage" id="home" aria-label="김기범 소개">
+        <div class="story-snaps" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="story-pin">
+          <canvas id="story-canvas" aria-hidden="true"></canvas>
+          <div id="story-fallback" class="story-fallback" hidden>이 브라우저에서는 움직이는 배경을 표시할 수 없습니다.</div>
+          <div class="story-shade"></div>
+          <div class="story-panels">
+            <article class="story-panel story-panel-intro is-active" data-story-panel aria-hidden="false">
+              <div class="story-identity">
+                <p class="story-name">김기범 <span>BACKEND DEVELOPER</span></p>
+                <p class="story-contact"><a href="mailto:s2559@e-mirim.hs.kr">s2559@e-mirim.hs.kr</a><a href="https://github.com/gimgibum" target="_blank" rel="noreferrer">GitHub ↗</a></p>
+              </div>
+              <h1>배우고, 만들며,<br>더 나은 흐름으로.</h1>
+              <p>꾸준히 성장해 나가는 신입 개발자입니다.<br>아이디어를 실제로 움직이는 서비스로 만듭니다.</p>
+              <div class="story-chips"><span>NODE.JS</span><span>MYSQL</span><span>JAVA</span></div>
+            </article>
+            <article class="story-panel" data-story-panel aria-hidden="true" inert>
+              <span class="story-number">01</span>
+              <h2>데이터가 흐르는 길을<br>차근히 설계합니다.</h2>
+              <p>Wendy 프로젝트에서 백엔드 API와 데이터베이스 설계를 맡아, 친구들과 일정을 공유하는 경험을 만들었습니다.</p>
+              <div class="story-chips"><span>BACKEND API</span><span>DATABASE</span><span>SUPABASE</span></div>
+            </article>
+            <article class="story-panel" data-story-panel aria-hidden="true" inert>
+              <span class="story-number">02</span>
+              <h2>작은 프로젝트도<br>끝까지 직접 만듭니다.</h2>
+              <p>Tikko는 공부 시간을 기록하고 관리하는 개인 프로젝트입니다. Node.js와 MySQL을 연결하며 데이터가 오가는 과정을 익혔습니다.</p>
+              <div class="story-chips"><span>PERSONAL PROJECT</span><span>NODE.JS</span><span>MYSQL</span></div>
+            </article>
+            <article class="story-panel" data-story-panel aria-hidden="true" inert>
+              <span class="story-number">03</span>
+              <h2>함께 만들면,<br>더 나은 답이 나옵니다.</h2>
+              <p>Wendy에서 공유 일정의 실시간 동기화를 구현하고, 팀원들과 역할을 나눠 하나의 결과물로 완성했습니다.</p>
+              <div class="story-chips"><span>TEAM PROJECT</span><span>REAL-TIME SYNC</span><span>COLLABORATION</span></div>
+            </article>
+            <article class="story-panel" data-story-panel aria-hidden="true" inert>
+              <span class="story-number">04</span>
+              <h2>배운 것을 적용하고,<br>기술을 넓혀갑니다.</h2>
+              <p>Java와 JavaScript는 수업과 개인 프로젝트로 익히고, Python은 COS Pro 2급을 취득했습니다. Supabase도 독학으로 배우고 있습니다.</p>
+              <div class="story-chips"><span>JAVA</span><span>JAVASCRIPT</span><span>PYTHON · COS PRO 2</span></div>
+            </article>
+            <article class="story-panel" data-story-panel aria-hidden="true" inert>
+              <span class="story-number">05</span>
+              <h2>꾸준히 성장하는<br>백엔드 개발자, 김기범입니다.</h2>
+              <p>좋은 질문을 놓치지 않고, 배운 것을 코드로 증명하며 한 걸음씩 나아가겠습니다.</p>
+              <div class="story-cta"><a href="#work">프로젝트 보기 ↗</a><a href="#contact">함께 이야기하기 ↗</a></div>
+            </article>
+          </div>
+          <div class="story-progress" role="group" aria-label="소개 장면 선택">
+            <button type="button" class="is-active" data-story-step="0" aria-label="소개 1"></button>
+            <button type="button" data-story-step="1" aria-label="소개 2"></button>
+            <button type="button" data-story-step="2" aria-label="소개 3"></button>
+            <button type="button" data-story-step="3" aria-label="소개 4"></button>
+            <button type="button" data-story-step="4" aria-label="소개 5"></button>
+            <button type="button" data-story-step="5" aria-label="소개 6"></button>
+          </div>
+          <div class="story-hint" aria-hidden="true"><span>SCROLL</span><i></i><i></i></div>
+        </div>
+      </section>
+
+      <section class="about section-wrap section-block" id="about">
+        <div class="section-kicker"><span>01</span><span>ABOUT ME</span></div>
+        <div class="about-content">
+          <p class="eyebrow">A DEVELOPER IN PROGRESS</p>
+          <h2>성장은 거창한 한 번보다<br><span class="muted-text">꾸준한 한 걸음에서 시작됩니다.</span></h2>
+          <div class="about-bottom">
+            <p>작은 기능도 왜 필요한지 고민하고, 동작하는 결과물로 답을 찾습니다. 배우는 것을 두려워하지 않고, 더 나은 방법을 찾아가는 개발자가 되고 싶습니다.</p>
+            <div class="principles">
+              <div><span>01</span><b>배우고</b><small>모르는 것을 알아가는 과정</small></div>
+              <div><span>02</span><b>만들고</b><small>아이디어를 실제 서비스로</small></div>
+              <div><span>03</span><b>개선합니다</b><small>한 번 더 나은 방향으로</small></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="work section-wrap section-block" id="work">
+        <div class="section-kicker"><span>02</span><span>SELECTED WORK</span></div>
+        <div class="section-heading">
+          <div><p class="eyebrow">THINGS I'VE BUILT</p><h2>작은 아이디어를<br>쓸모 있는 경험으로.</h2></div>
+          <span class="work-count">02 PROJECTS</span>
+        </div>
+        <article class="project-card">
+          <div class="project-visual">
+            <div class="calendar-window">
+              <div class="window-top"><span></span><span></span><span></span><i>WENDY / YOUR SPACE</i></div>
+              <div class="calendar-head"><b>My Calendar</b><span>‹ &nbsp; JUNE 2026 &nbsp; ›</span></div>
+              <div class="calendar-grid" aria-hidden="true">
+                <span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span><span>S</span>
+                <i>01</i><i>02</i><i class="event">03<small>팀 회의</small></i><i>04</i><i>05</i><i>06</i><i>07</i>
+                <i>08</i><i>09</i><i>10</i><i class="event violet">11<small>스터디</small></i><i>12</i><i>13</i><i>14</i>
+                <i>15</i><i>16</i><i>17</i><i>18</i><i class="event">19<small>마감</small></i><i>20</i><i>21</i>
+              </div>
+            </div>
+            <span class="project-stamp">SIDE<br>PROJECT<br><b>↗</b></span>
+          </div>
+          <div class="project-info">
+            <div class="project-overline"><span>WEB APPLICATION</span><span>01 / 01</span></div>
+            <h3>Wendy<span class="accent-text">.</span></h3>
+            <p class="project-subtitle">친구들과 함께 만드는 맞춤 캘린더</p>
+            <p class="project-description">친구들과 일정을 공유하고 함께 계획을 세우는 맞춤 캘린더 웹사이트입니다. 백엔드 API와 데이터베이스 설계를 맡았고, 공유 일정의 실시간 동기화를 구현했습니다.</p>
+            <div class="project-tags"><span>HTML</span><span>JavaScript</span><span>Supabase</span><span>GitHub</span></div>
+            <div class="project-footer">
+              <span>팀 프로젝트 · 백엔드 API · DB 설계<br>역할을 나누고 함께 완성하는 협업의 가치를 배웠습니다.</span>
+              <a class="arrow-icon" href="https://gimgibum.github.io/Wendy/" target="_blank" rel="noreferrer" aria-label="Wendy 프로젝트 열기">↗</a>
+            </div>
+          </div>
+        </article>
+        <article class="project-card project-card-secondary">
+          <div class="project-visual project-visual-tikko" aria-label="공부 시간을 기록하는 타이머 대시보드 그래픽">
+            <div class="timer-window">
+              <div class="timer-overline"><span>TIKKO / STUDY SESSION</span><span class="timer-live"><i></i> FOCUSING</span></div>
+              <p class="timer-label">TODAY'S FOCUS TIME</p>
+              <strong class="timer-display">02<span>:</span>35<span>:</span>12</strong>
+              <div class="timer-track"><span></span></div>
+              <div class="timer-stats"><span>목표 시간 <b>04:00:00</b></span><span>집중 세션 <b>03</b></span></div>
+              <div class="timer-button"><span></span> 공부 기록 이어가기</div>
+            </div>
+            <span class="timer-orbit" aria-hidden="true"></span>
+          </div>
+          <div class="project-info">
+            <div class="project-overline"><span>WEB APPLICATION</span><span>02 / 02</span></div>
+            <h3>Tikko<span class="accent-text">.</span></h3>
+            <p class="project-subtitle">공부 시간을 기록하고 관리하는 웹사이트</p>
+            <p class="project-description">공부한 시간을 체크하고 학습 시간을 관리하는 웹사이트입니다. Node.js 프로그램과 MySQL 데이터베이스를 연결하는 과정이 프로젝트의 가장 큰 기술적 과제였습니다.</p>
+            <div class="project-tags"><span>Node.js</span><span>MySQL</span><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+            <div class="project-footer"><span>개인 프로젝트 · 기획 및 개발<br>Node.js와 MySQL을 연결하는 과정을 다뤘습니다.</span><span class="arrow-icon" aria-hidden="true">↗</span></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="stack section-wrap section-block" id="stack">
+        <div class="section-kicker"><span>03</span><span>TOOLKIT</span></div>
+        <div class="stack-content">
+          <div><p class="eyebrow">LEARNING BY BUILDING</p><h2>배운 것을 만들며,<br>기술을 넓혀갑니다.</h2></div>
+          <div class="stack-list">
+            <div class="stack-row"><span>01</span><b>Node.js</b><i>사용 경험</i></div>
+            <div class="stack-row"><span>02</span><b>MySQL</b><i>사용 경험</i></div>
+            <div class="stack-row"><span>03</span><b>Java</b><i>수업 · 개인 프로젝트</i></div>
+            <div class="stack-row"><span>04</span><b>JavaScript</b><i>수업 · 개인 프로젝트</i></div>
+            <div class="stack-row"><span>05</span><b>Python</b><i>COS Pro 2급</i></div>
+            <div class="stack-row"><span>06</span><b>Supabase</b><i>독학 · 기초 사용</i></div>
+            <p class="stack-note">기술 숙련도를 부풀리기보다, 실제 학습과 프로젝트 경험을 기준으로 정리했습니다.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact section-wrap" id="contact">
+        <div class="section-kicker"><span>04</span><span>CONTACT</span></div>
+        <p class="eyebrow">HAVE A GOOD IDEA?</p>
+        <h2>함께 만들고<br><span class="muted-text">함께 성장해요.</span></h2>
+        <a class="contact-email" href="mailto:s2559@e-mirim.hs.kr">s2559@e-mirim.hs.kr <span aria-hidden="true">↗</span></a>
+        <div class="contact-links">
+          <a href="https://github.com/gimgibum" target="_blank" rel="noreferrer">GITHUB <span aria-hidden="true">↗</span></a>
+          <a href="mailto:s2559@e-mirim.hs.kr">EMAIL <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-wrap">
+      <a class="brand" href="#home"><span class="brand-mark">K</span><span>GIBEOM KIM<span class="brand-dot">.</span></span></a>
+      <span>LEARNING. BUILDING. GROWING.</span>
+      <span>© 2026 GIBEOM KIM</span>
+    </footer>
+  </body>
+</html>
